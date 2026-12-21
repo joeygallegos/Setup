@@ -34,7 +34,7 @@ There is this funny repository that I suggest any visitor check out: [hacker-scr
 * [ASUS GeForce RTX 2070 Overclocked O8G GDDR6](https://www.amazon.com/GeForce-Overclocked-Type-C-Graphic-ROG-STRIX-RTX2070-O8G-GAMING/dp/B07JFYT2KD/)
 * NEW [ASUS NVIDIA GeForce RTX 3080 Ti TUF Overclocked 12GB GDDR6X](https://www.microcenter.com/product/673141/NVIDIA_GeForce_RTX_3080_Ti_TUF_Overclocked_Triple-Fan_12GB_GDDR6X_PCIe_40_Graphics_Card_(Refurbished))
 * [NZXT Kraken X72 360mm](https://www.amazon.com/gp/product/B079J2N8Q8/)
-* [CORSAIR TX650M](https://www.amazon.com/dp/B01N18J52E/)
+* [Corsair RM1000e](https://www.microcenter.com/product/713545/corsair-rm1000e-1000-watt-cybenetics-platinum-atx-fully-modular-power-supply-atx-31-compatible-(black))
 * [AMD Ryzen 7 2700X](https://www.amazon.com/AMD-Ryzen-Processor-Wraith-Cooler/dp/B07B428M7F/)
 * [ROG STRIX X470-F GAMING](https://www.asus.com/us/Motherboards/ROG-STRIX-X470-F-GAMING/)
 * [Samsung SSD 860 EVO 250GB](https://www.amazon.com/dp/B07864WMK8/)
