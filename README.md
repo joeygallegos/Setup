@@ -68,6 +68,7 @@ There is this funny repository that I suggest any visitor check out: [hacker-scr
 # On the go
 * [NP350E7C-A01US](https://www.amazon.com/dp/B00BBO0Z7W)
 * [iPad Pro 13-inch M4 Chip](https://www.costco.com/p/-/ipad-pro-13-inch-256gb-wi-fi-cellular-m4-chip-built-for-apple-intelligence/4000370120)
+* [ESP32 Flipper](https://www.amazon.com/gp/product/B0FMFD54K3/ref=ox_sc_act_title_3?smid=A3P8OJPGEGCZAI&psc=1)
 
 # Useful Applications
 * [Wallcat](https://github.com/PaitoAnderson/WallcatWindows)
